@@ -36,7 +36,8 @@ const Karan = {
     role: "👨‍💻 Security Engineer",   // Expert in safeguarding systems and data
 
     certifications: [
-        "eCPPT (in progress)",      // 🛠️ eLearn Security Certified Professional Penetration Tester
+        "GPEN",                     // 🛠️ GIAC Certified Penetration Tester
+        "eCPPT",                    // 🛠️ eLearn Security Certified Professional Penetration Tester
         "SANS GCIH",                // 🏅 GIAC Certified Incident Handler
         "SANS GSEC",                // 🏅 GIAC Certified Security Essentials
         "SANS GFACT",               // 🏅 GIAC Certified Security Foundations
